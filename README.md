@@ -1,6 +1,6 @@
 # Hey, I’m Ted Carr 👋
 
-I build software for creators and coaches. I started Optins because setting up a simple funnel shouldn’t take half an hour.
+I build software for creators, coaches, and vegans. I started Optins.com because setting up a simple funnel shouldn’t take half an hour.
 
 ## Projects
 
