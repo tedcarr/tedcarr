@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hey, I’m Ted Carr 👋
 
-<!--
-**tedcarr/tedcarr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build software for creators and coaches. I started Optins because setting up a simple funnel shouldn’t take half an hour.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it does |
+| --- | --- |
+| [Optins.com](https://optins.com/) | Funnels, chatbots, booking calendars, and agreements in one place. |
+| [1on1Coaching.com](https://1on1coaching.com/) | A workspace for coaches to track client goals, notes, check-ins, and progress. |
+| [TedCarr.com](https://tedcarr.com/) | My home base for books, videos, and projects. |
+| [Fruitarian Fitness](https://www.skool.com/vegan/about) | An online fitness club with workouts, live calls, and lift feedback. |
+
+## Public code
+
+- [Drive Vault](https://github.com/tedcarr/drivevault)
+- [My first GitHub Pages site](https://github.com/tedcarr/tedcarr.github.io)
+- [Early Ruby experiment](https://github.com/tedcarr/omgmakeme)
